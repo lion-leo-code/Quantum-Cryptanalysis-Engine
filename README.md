@@ -28,7 +28,7 @@ an end-to-end **toy RSA attack**, **benchmarks** against trial division and Poll
 Requires Python 3.11.
 
 ```powershell
-git clone https://github.com/lion-leo-code/quantum-cryptanalysis-engine.git
+git clone https://github.com/lion-leo-code/Quantum-Cryptanalysis-Engine.git
 cd quantum-cryptanalysis-engine
 py -3.11 -m venv .venv
 .\.venv\Scripts\Activate.ps1
